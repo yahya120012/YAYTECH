@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="YAYTECH - Profesyonel web tasarım, web geliştirme, SEO optimizasyonu ve dijital çözümler. Modern teknolojilerle işletmenizi dijital dünyada öne çıkarıyoruz.">
+    <meta name="keywords"
+        content="web tasarım, web geliştirme, SEO, dijital pazarlama, web sitesi, e-ticaret, mobil uyumlu web sitesi, İstanbul web tasarım">
+    <meta name="author" content="YAYTECH">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yaytech.com/">
+    <meta property="og:title" content="YAYTECH - Profesyonel Web Tasarım ve Geliştirme Hizmetleri">
+    <meta property="og:description"
+        content="Modern teknolojilerle işletmenizi dijital dünyada öne çıkarıyoruz. Profesyonel web siteleri ve yazılım çözümleriyle yanınızdayız.">
+    <meta property="og:image" content="YAYTECH.webp">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://yaytech.com/">
+    <meta property="twitter:title" content="YAYTECH - Profesyonel Web Tasarım ve Geliştirme Hizmetleri">
+    <meta property="twitter:description"
+        content="Modern teknolojilerle işletmenizi dijital dünyada öne çıkarıyoruz. Profesyonel web siteleri ve yazılım çözümleriyle yanınızdayız.">
+    <meta property="twitter:image" content="YAYTECH.webp">
+
+    <title>YAYTECH - Profesyonel Web Tasarım ve Geliştirme Hizmetleri</title>
+
+    <!-- Critical CSS Inline for Above-the-Fold Content -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box
+        }
+
+        :root {
+            --primary-color: #6366f1;
+            --primary-dark: #4f46e5;
+            --primary-light: #818cf8;
+            --secondary-color: #8b5cf6;
+            --accent-color: #ec4899;
+            --text-primary: #1e293b;
+            --text-secondary: #64748b;
+            --text-light: #94a3b8;
+            --bg-primary: #fff;
+            --bg-secondary: #f8fafc;
+            --bg-dark: #0f172a;
+            --border-color: #e2e8f0;
+            --gradient-1: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --gradient-2: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --gradient-3: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)
+        }
+
+        html {
+            scroll-behavior: smooth
+        }
+
+        body {
+            font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: var(--text-primary);
+            background-color: var(--bg-primary);
+            overflow-x: hidden
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px
+        }
+
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, .8);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border-color);
+            transition: all .3s ease;
+            min-height: 70px;
+            contain: layout style paint
+        }
+
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: .75rem;
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            text-decoration: none
+        }
+
+        .logo-img {
+            height: 50px;
+            width: 50px;
+            object-fit: contain;
+            transition: transform .3s ease;
+            flex-shrink: 0;
+            aspect-ratio: 1/1;
+            display: block
+        }
+
+        .logo-text {
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: -.5px;
+            font-weight: 800;
+            white-space: nowrap;
+            transition: all .3s ease
+        }
+
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            padding-top: 80px;
+            contain: layout style paint
+        }
+
+        .hero-content {
+            text-align: center;
+            max-width: 800px;
+            z-index: 1
+        }
+
+        .hero-title {
+            font-size: clamp(2.5rem, 8vw, 5rem);
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            color: var(--text-primary)
+        }
+
+        .highlight {
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text
+        }
+    </style>
+
+    <!-- Performance: preload fonts and icons, then load main stylesheet -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Load only essential font weights initially -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" as="style"
+        onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    </noscript>
+    <!-- Load additional font weights after page load -->
+    <script>
+        window.addEventListener('load', function () {
+            var link = document.createElement('link');
+            link.rel = 'stylesheet';
+            link.href = 'https://fonts.googleapis.com/css2?family=Inter:wght@300;500;800&display=swap';
+            document.head.appendChild(link);
+        });
+    </script>
+
+    <!-- Font Awesome - Defer loading to improve initial render -->
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" as="style"
+        onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    </noscript>
+    <!-- Fallback for icons before Font Awesome loads -->
+    <style>
+        .fa-solid:before {
+            content: "•";
+            font-family: system-ui;
+            font-weight: bold
+        }
+    </style>
+
+    <!-- Main CSS - Load asynchronously -->
+    <link rel="preload" href="styles.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet" href="styles.css">
+    </noscript>
+    <link rel="icon" type="image/png" href="YAYTECH.webp">
+
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <img src="YAYTECH.webp" alt="YAYTECH Logo" class="logo-img" width="50" height="50">
+                    <span class="logo-text">YAYTECH</span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link"> <i class="fa-solid fa-house"></i> Anal Sayfa</a></li>
+                    <li><a href="#services" class="nav-link"> <i class="fa-solid fa-gears"></i> Hizmetlerimiz</a></li>
+                    <li><a href="#about" class="nav-link"> <i class="fa-solid fa-building"></i> Hakkımızda</a></li>
+                    <li><a href="#faq" class="nav-link"> <i class="fa-solid fa-question"></i> SSS</a></li>
+                    <li><a href="#contact" class="nav-link"> <i class="fa-solid fa-envelope"></i> İletişim</a></li>
+                </ul>
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge fade-in-up">
+                    <span class="badge-text">Teknoloji ile Geleceği Şekillendiriyoruz</span>
+                </div>
+                <h1 class="hero-title fade-in-up" style="animation-delay: 0.1s">
+                    <span class="title-line">İnovatif</span>
+                    <span class="title-line highlight">Web Çözümleri</span>
+                    <span class="title-line">Geliştiriyoruz</span>
+                </h1>
+                <p class="hero-description fade-in-up" style="animation-delay: 0.2s">
+                    Modern teknolojilerle işletmenizi dijital dünyada öne çıkarıyoruz.
+                    Profesyonel web siteleri ve yazılım çözümleriyle yanınızdayız.
+                </p>
+                <div class="hero-buttons fade-in-up" style="animation-delay: 0.3s">
+                    <button class="btn btn-primary" id="startProjectBtn">
+                        <span>Projeye Başla</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                    <a href="#services" class="btn btn-secondary">
+                        <span>Hizmetlerimiz</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label fade-in">Hizmetlerimiz</span>
+                <h2 class="section-title fade-in" style="animation-delay: 0.1s">
+                    Size Sunduğumuz <span class="highlight">Çözümler</span>
+                </h2>
+                <p class="section-description fade-in" style="animation-delay: 0.2s">
+                    Modern web teknolojileri ile işletmenizin dijital varlığını güçlendiriyoruz
+                </p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-animation="fade-in-up" data-service="web-tasarim">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                            <line x1="8" y1="21" x2="16" y2="21"></line>
+                            <line x1="12" y1="17" x2="12" y2="21"></line>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Web Tasarım</h3>
+                    <p class="service-description">
+                        Modern, responsive ve kullanıcı dostu web siteleri tasarlıyoruz.
+                        Markanızın dijital kimliğini yansıtan özgün tasarımlar.
+                    </p>
+                    <div class="service-link" data-service="web-tasarim" style="cursor: pointer;">
+                        <span>Daha Fazla</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="service-card" data-animation="fade-in-up" style="animation-delay: 0.1s"
+                    data-service="web-gelistirme">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Web Geliştirme</h3>
+                    <p class="service-description">
+                        En son teknolojilerle ölçeklenebilir ve performanslı web uygulamaları
+                        geliştiriyoruz. Hızlı, güvenli ve modern çözümler.
+                    </p>
+                    <div class="service-link" data-service="web-gelistirme" style="cursor: pointer;">
+                        <span>Daha Fazla</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="service-card" data-animation="fade-in-up" style="animation-delay: 0.2s" data-service="seo">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z">
+                            </path>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                            <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">SEO Optimizasyonu</h3>
+                    <p class="service-description">
+                        Arama motorlarında üst sıralarda yer almanızı sağlıyoruz.
+                        Organik trafik artışı ve dijital görünürlük için SEO stratejileri.
+                    </p>
+                    <div class="service-link" data-service="seo" style="cursor: pointer;">
+                        <span>Daha Fazla</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="service-card" data-animation="fade-in-up" style="animation-delay: 0.3s" role="article"
+                    aria-label="Eski web sitelerini yenileme servisi" data-service="site-yenileme">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <polyline points="15 3 18 6 12 6" />
+                            <path d="M3 12a9 9 0 0 1 15-6" />
+                            <polyline points="9 21 6 18 12 18" />
+                            <path d="M21 12a9 9 0 0 1-15 6" />
+                        </svg>
+                    </div>
+
+                    <h3 class="service-title">Eski Web Sitelerini Yenileme</h3>
+
+                    <p class="service-description">
+                        Kullanıcı dostu tasarım, güncel performans optimizasyonu ve mobil uyumluluk ile
+                        mevcut sitenizi modernize ediyoruz. İçerik güncelleme, SEO temel iyileştirmeleri ve hız artırma
+                        dahil.
+                    </p>
+
+                    <div class="service-link" data-service="site-yenileme" role="link" tabindex="0"
+                        aria-label="Eski site yenileme hakkında daha fazla bilgi" style="cursor: pointer;">
+                        <span>Daha Fazla</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                            <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="service-card" data-animation="fade-in-up" style="animation-delay: 0.4s"
+                    data-service="teknik-destek">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Teknik Destek</h3>
+                    <p class="service-description">
+                        7/24 teknik destek hizmeti sunuyoruz. Web sitenizin sürekli
+                        güncel ve güvenli kalması için yanınızdayız.
+                    </p>
+                    <div class="service-link" data-service="teknik-destek" style="cursor: pointer;">
+                        <span>Daha Fazla</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="service-card" data-animation="fade-in-up" style="animation-delay: 0.4s"
+                    data-service="google-haritalar" role="article" aria-label="Google Haritalar Optimizasyonu Hizmeti">
+
+                    <div class="service-icon" aria-hidden="true">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 10c0 6-9 11-9 11S3 16 3 10a9 9 0 1 1 18 0z" />
+                            <circle cx="12" cy="10" r="2.8" fill="currentColor" stroke="none" />
+                        </svg>
+                    </div>
+
+                    <h3 class="service-title">Google Haritalar Optimizasyonu</h3>
+
+                    <p class="service-description">
+                        İşletmenizi Google Haritalar’a profesyonel şekilde ekleyerek
+                        yerel müşterilerinizin sizi daha hızlı ve kolay bulmasını sağlıyoruz.
+                    </p>
+
+                    <a href="service-google-haritalar.html" class="service-link" data-service="google-haritalar"
+                        aria-label="Google Haritalar Hizmeti Detay Sayfası">
+                        <span>Daha Fazla</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </a>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="section-label fade-in">Hakkımızda</span>
+                    <h2 class="section-title fade-in" style="animation-delay: 0.1s">
+                        Teknoloji ile <span class="highlight">Geleceği</span> İnşa Ediyoruz
+                    </h2>
+                    <p class="about-description fade-in" style="animation-delay: 0.2s">
+                        YAYTECH olarak, modern web teknolojileri konusunda uzmanlaşmış bir ekibiz.
+                        Müşterilerimize en iyi dijital çözümleri sunmak için sürekli kendimizi
+                        geliştiriyor ve yenilikçi projeler üretiyoruz.
+                    </p>
+                    <p class="about-description fade-in" style="animation-delay: 0.3s">
+                        Her projede kalite, performans ve kullanıcı deneyimini ön planda tutuyoruz.
+                        İşletmenizin dijital dönüşüm yolculuğunda güvenilir bir partner olarak
+                        yanınızdayız.
+                    </p>
+                    <div class="stats-grid fade-in" style="animation-delay: 0.4s">
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="100">0</div>
+                            <div class="stat-label">Tamamlanan Proje</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="50">0</div>
+                            <div class="stat-label">Mutlu Müşteri</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="5">0</div>
+                            <div class="stat-label">Yıllık Deneyim</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="visual-card">
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <div class="code-line"></div>
+                            <div class="code-line"></div>
+                            <div class="code-line"></div>
+                            <div class="code-line"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label fade-in">SSS</span>
+                <h2 class="section-title fade-in" style="animation-delay: 0.1s">
+                    Sık Sorulan <span class="highlight">Sorular</span>
+                </h2>
+                <p class="section-description fade-in" style="animation-delay: 0.2s">
+                    Merak ettiğiniz soruların cevaplarını burada bulabilirsiniz
+                </p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item fade-in" data-animation="fade-in-up">
+                    <div class="faq-question">
+                        <h3>Web sitesi yaptırmak ne kadar sürer?</h3>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <path d="M6 9l6 6 6-6"></path>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Proje kapsamına göre değişmekle birlikte, basit bir web sitesi 2-4 hafta, kurumsal web
+                            siteleri 4-8 hafta sürmektedir, esnek süreç için bizimle iletişime geçebilirsiniz.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in" data-animation="fade-in-up" style="animation-delay: 0.1s">
+                    <div class="faq-question">
+                        <h3>Web sitesi fiyatları nasıl belirleniyor?</h3>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <path d="M6 9l6 6 6-6"></path>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Fiyatlandırma, projenin kapsamı, sayfa sayısı, özel özellikler, tasarım karmaşıklığı ve
+                            geliştirme süresine göre belirlenir. Her proje için özel teklif hazırlıyoruz. Detaylı bilgi
+                            için "Projeye Başla" formunu doldurabilirsiniz.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in" data-animation="fade-in-up" style="animation-delay: 0.2s">
+                    <div class="faq-question">
+                        <h3>Web sitem mobil uyumlu olacak mı?</h3>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <path d="M6 9l6 6 6-6"></path>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Evet, tüm web sitelerimiz responsive (mobil uyumlu) olarak geliştirilir. Mobil, tablet ve
+                            masaüstü cihazlarda mükemmel görünüm ve kullanım deneyimi sağlıyoruz.</p>
+                    </div>
+                </div>
+
+
+
+                <div class="faq-item fade-in" data-animation="fade-in-up" style="animation-delay: 0.4s">
+                    <div class="faq-question">
+                        <h3>SEO hizmeti dahil mi?</h3>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <path d="M6 9l6 6 6-6"></path>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Tüm web sitelerimiz SEO uyumlu olarak geliştirilir. Temel SEO optimizasyonu (meta etiketleri,
+                            yapısal iyileştirmeler, hız optimizasyonu) dahildir. Kapsamlı SEO hizmeti için ayrı bir
+                            paket sunuyoruz.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in" data-animation="fade-in-up" style="animation-delay: 0.5s">
+                    <div class="faq-question">
+                        <h3>Hosting ve domain hizmeti veriyor musunuz?</h3>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <path d="M6 9l6 6 6-6"></path>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Evet, hosting ve domain hizmeti sunuyoruz. Güvenilir hosting sağlayıcıları ile çalışıyoruz ve
+                            kurulum desteği sağlıyoruz. Ayrıca mevcut hosting'iniz varsa oraya da yükleyebiliriz.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in" data-animation="fade-in-up" style="animation-delay: 0.6s">
+                    <div class="faq-question">
+                        <h3>Proje tesliminden sonra destek veriyor musunuz?</h3>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <path d="M6 9l6 6 6-6"></path>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Evet, tüm projelerimizde teslim sonrası 1 ay ücretsiz destek sunuyoruz. Ayrıca 7/24 teknik
+                            destek paketlerimiz mevcuttur. Güncelleme, bakım ve güvenlik hizmetleri için farklı paketler
+                            sunuyoruz.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label fade-in">İletişim</span>
+                <h2 class="section-title fade-in" style="animation-delay: 0.1s">
+                    Projenizi <span class="highlight">Konuşalım</span>
+                </h2>
+                <p class="section-description fade-in" style="animation-delay: 0.2s">
+                    Size nasıl yardımcı olabileceğimizi öğrenmek için bizimle iletişime geçin
+                </p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info fade-in">
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <h4>Adres</h4>
+                            <p>İstanbul, Türkiye</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                </path>
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <h4>Telefon</h4>
+                            <p>+90 (XXX) XXX XX XX</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                </path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <h4>E-posta</h4>
+                            <p>info@yaytech.com</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form fade-in" style="animation-delay: 0.2s" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Adınız Soyadınız" required>
+                        <label for="name"></label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="E-posta Adresiniz" required>
+                        <label for="email"></label>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" name="phone" placeholder="Telefon Numaranız">
+                        <label for="phone"></label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" placeholder="Mesajınız" required></textarea>
+                        <label for="message"></label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <span>Mesaj Gönder</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M2.5 17.5L17.5 2.5M17.5 2.5H7.5M17.5 2.5V12.5" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <img src="YAYTECH.webp" alt="YAYTECH Logo" class="logo-img" width="60" height="60">
+                        <span class="logo-text">YAYTECH</span>
+                    </div>
+                    <p>İnovatif teknoloji çözümleri ile geleceği şekillendiriyoruz.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Hızlı Linkler</h4>
+                        <ul>
+                            <li><a href="#home"> <i class="fa-solid fa-house"></i> Ana Sayfa</a></li>
+                            <li><a href="#services"> <i class="fa-solid fa-gears"></i> Hizmetlerimiz</a></li>
+                            <li><a href="#about"> <i class="fa-solid fa-building"></i> Hakkımızda</a></li>
+                            <li><a href="#faq"> <i class="fa-solid fa-question"></i> SSS</a></li>
+                            <li><a href="#contact"> <i class="fa-solid fa-envelope"></i> İletişim</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Hizmetler</h4>
+                        <ul>
+                            <li><a href="#services"> <i class="fa-solid fa-display"></i> Web Tasarım</a></li>
+                            <li><a href="#services"> <i class="fa-solid fa-globe"></i> Web Geliştirme</a></li>
+                            <li><a href="#services"> <i class="fa-solid fa-chart-line"></i> SEO</a></li>
+                            <li><a href="#services"> <i class="fa-solid fa-arrow-rotate-right"></i> Site Yenileme</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>İletişim</h4>
+                        <ul>
+                            <li><a href="mailto:info@yaytech.com"> <i class="fa-solid fa-envelope"></i>
+                                    info@yaytech.com</a></li>
+                            <li><a href="tel:+90 (XXX) XXX XX XX"> <i class="fa-solid fa-phone"></i>+90(XXX) XXX XX
+                                    XX</a></li>
+                            <li><a href="https://maps.app.goo.gl/1234567890"> <i class="fa-solid fa-map-marker-alt"></i>
+                                    İstanbul, Türkiye</a> </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 YAYTECH. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div class="modal-overlay" id="projectModal">
+        <div class="modal-container">
+            <button class="modal-close" id="modalClose">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title">Projenizi Oluşturalım</h2>
+                    <p class="modal-subtitle">Web sitenizin özelliklerini seçin, size özel bir teklif hazırlayalım</p>
+                </div>
+                <form class="project-form" id="projectForm" action="mail.php" method="POST">
+                    <div class="form-section">
+                        <h3 class="form-section-title">Temel Bilgiler</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="projectName">Proje Adı / Şirket Adı *</label><br><br>
+                                <input type="text" id="projectName" name="projectName" placeholder="Örn: ABC Şirketi"
+                                    required>
+                            </div>
+                            <div class="form-group">
+                                <label for="projectType">Proje Türü *</label><br><br>
+                                <select id="projectType" name="projectType" required>
+                                    <option value="">Seçiniz</option>
+                                    <option value="kurumsal">Kurumsal Web Sitesi</option>
+                                    <option value="portfolio">Portfolio / Kişisel Site</option>
+                                    <option value="blog">Blog / Haber Sitesi</option>
+                                    <option value="landing">Landing Page</option>
+                                    <option value="diger">Diğer</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3 class="form-section-title">Web Sitesi Özellikleri</h3>
+                        <div class="features-grid">
+                            <label class="feature-checkbox">
+                                <input type="checkbox" name="features" value="responsive">
+                                <div class="checkbox-custom">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                        <path d="M13.5 4L6 11.5L2.5 8" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </div>
+                                <div class="feature-content">
+                                    <span class="feature-name">Responsive Tasarım</span>
+                                    <span class="feature-desc">Mobil, tablet ve desktop uyumlu</span>
+                                </div>
+                            </label>
+
+                            <label class="feature-checkbox">
+                                <input type="checkbox" name="features" value="seo">
+                                <div class="checkbox-custom">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                        <path d="M13.5 4L6 11.5L2.5 8" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </div>
+                                <div class="feature-content">
+                                    <span class="feature-name">SEO Optimizasyonu</span>
+                                    <span class="feature-desc">Arama motorlarında üst sıralarda</span>
+                                </div>
+                            </label>
+
+                            <label class="feature-checkbox">
+                                <input type="checkbox" name="features" value="cms">
+                                <div class="checkbox-custom">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                        <path d="M13.5 4L6 11.5L2.5 8" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </div>
+                                <div class="feature-content">
+                                    <span class="feature-name">İçerik Yönetim Sistemi</span>
+                                    <span class="feature-desc">Kendi başınıza içerik güncelleyin</span>
+                                </div>
+                            </label>
+
+                            <label class="feature-checkbox">
+                                <input type="checkbox" name="features" value="multilang">
+                                <div class="checkbox-custom">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                        <path d="M13.5 4L6 11.5L2.5 8" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </div>
+                                <div class="feature-content">
+                                    <span class="feature-name">Çoklu Dil Desteği</span>
+                                    <span class="feature-desc">Türkçe, İngilizce ve daha fazlası</span>
+                                </div>
+                            </label>
+
+                            <label class="feature-checkbox">
+                                <input type="checkbox" name="features" value="analytics">
+                                <div class="checkbox-custom">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                        <path d="M13.5 4L6 11.5L2.5 8" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </div>
+                                <div class="feature-content">
+                                    <span class="feature-name">Analitik Entegrasyonu</span>
+                                    <span class="feature-desc">Google Analytics, ziyaretçi takibi</span>
+                                </div>
+                            </label>
+
+                            <label class="feature-checkbox">
+                                <input type="checkbox" name="features" value="social">
+                                <div class="checkbox-custom">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                        <path d="M13.5 4L6 11.5L2.5 8" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </div>
+                                <div class="feature-content">
+                                    <span class="feature-name">Sosyal Medya Entegrasyonu</span>
+                                    <span class="feature-desc">Facebook, Instagram, LinkedIn bağlantıları</span>
+                                </div>
+                            </label>
+
+                            <label class="feature-checkbox">
+                                <input type="checkbox" name="features" value="contact">
+                                <div class="checkbox-custom">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                        <path d="M13.5 4L6 11.5L2.5 8" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </div>
+                                <div class="feature-content">
+                                    <span class="feature-name">İletişim Formu</span>
+                                    <span class="feature-desc">Müşteri mesajları için form</span>
+                                </div>
+                            </label>
+
+                            <label class="feature-checkbox">
+                                <input type="checkbox" name="features" value="blog">
+                                <div class="checkbox-custom">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                        <path d="M13.5 4L6 11.5L2.5 8" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </div>
+                                <div class="feature-content">
+                                    <span class="feature-name">Blog / Haber Bölümü</span>
+                                    <span class="feature-desc">İçerik paylaşımı için blog</span>
+                                </div>
+                            </label>
+
+                            <label class="feature-checkbox">
+                                <input type="checkbox" name="features" value="gallery">
+                                <div class="checkbox-custom">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                        <path d="M13.5 4L6 11.5L2.5 8" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </div>
+                                <div class="feature-content">
+                                    <span class="feature-name">Galeri / Portfolio</span>
+                                    <span class="feature-desc">Projelerinizi sergileyin</span>
+                                </div>
+                            </label>
+
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3 class="form-section-title">Renk Tercihi</h3>
+                        <p class="color-preference-desc">Web sitenizde kullanmak istediğiniz renkleri seçin</p>
+                        <div class="color-options">
+                            <label class="color-option">
+                                <input type="radio" name="colorPreference" value="blue">
+                                <div class="color-preview"
+                                    style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                                    <span class="color-name">Mavi / Mor</span>
+                                </div>
+                            </label>
+                            <label class="color-option">
+                                <input type="radio" name="colorPreference" value="green">
+                                <div class="color-preview"
+                                    style="background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);">
+                                    <span class="color-name">Yeşil</span>
+                                </div>
+                            </label>
+                            <label class="color-option">
+                                <input type="radio" name="colorPreference" value="orange">
+                                <div class="color-preview"
+                                    style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                                    <span class="color-name">Pembe / Kırmızı</span>
+                                </div>
+                            </label>
+                            <label class="color-option">
+                                <input type="radio" name="colorPreference" value="purple">
+                                <div class="color-preview"
+                                    style="background: linear-gradient(135deg, #a855f7 0%, #ec4899 100%);">
+                                    <span class="color-name">Mor / Pembe</span>
+                                </div>
+                            </label>
+                            <label class="color-option">
+                                <input type="radio" name="colorPreference" value="cyan">
+                                <div class="color-preview"
+                                    style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                                    <span class="color-name">Cyan / Mavi</span>
+                                </div>
+                            </label>
+                            <label class="color-option">
+                                <input type="radio" name="colorPreference" value="yellow">
+                                <div class="color-preview"
+                                    style="background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);">
+                                    <span class="color-name">Turuncu / Sarı</span>
+                                </div>
+                            </label>
+                            <label class="color-option">
+                                <input type="radio" name="colorPreference" value="dark">
+                                <div class="color-preview"
+                                    style="background: linear-gradient(135deg, #2d3748 0%, #1a202c 100%);">
+                                    <span class="color-name">Koyu / Siyah</span>
+                                </div>
+                            </label>
+                            <label class="color-option">
+                                <input type="radio" name="colorPreference" value="custom">
+                                <div class="color-preview"
+                                    style="background: linear-gradient(135deg, #e2e8f0 0%, #cbd5e1 100%);">
+                                    <span class="color-name">Özel Renk</span>
+                                </div>
+                            </label>
+                        </div>
+                        <div class="form-group" id="customColorGroup" style="display: none; margin-top: 1.5rem;">
+                            <label for="customColorNote">Özel Renk Açıklaması</label><br><br>
+                            <textarea id="customColorNote" name="customColorNote" rows="3"
+                                placeholder="Kullanmak istediğiniz renkleri veya marka renklerinizi açıklayın..."></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3 class="form-section-title">Ek Bilgiler</h3>
+                        <div class="form-group">
+                            <label for="projectBudget">Bütçe Aralığı</label><br><br>
+                            <select id="projectBudget" name="projectBudget">
+                                <option value="">Seçiniz</option>
+                                <option value="5000-10000">5.000 - 10.000 TL</option>
+                                <option value="10000-25000">10.000 - 25.000 TL</option>
+                                <option value="25000-50000">25.000 - 50.000 TL</option>
+                                <option value="50000+">50.000 TL ve üzeri</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="projectDeadline">Tahmini Teslimat Süresi</label><br><br>
+                            <select id="projectDeadline" name="projectDeadline">
+                                <option value="">Seçiniz</option>
+                                <option value="1month">1 Ay</option>
+                                <option value="2months">2 Ay</option>
+                                <option value="3months">3 Ay</option>
+                                <option value="flexible">Esnek</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="projectNotes">Ek Notlar veya Özel İstekler</label><br><br>
+                            <textarea id="projectNotes" name="projectNotes" rows="4"
+                                placeholder="Projeniz hakkında eklemek istediğiniz bilgiler..."></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3 class="form-section-title">İletişim Bilgileri</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contactName">Adınız Soyadınız *</label><br><br>
+                                <input type="text" id="contactName" name="contactName" placeholder="Ad Soyad" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactEmail">E-posta Adresiniz *</label><br><br>
+                                <input type="email" id="contactEmail" name="contactEmail" placeholder="ornek@email.com"
+                                    required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contactPhone">Telefon Numaranız *</label><br><br>
+                                <input type="tel" id="contactPhone" name="contactPhone" placeholder="05XX XXX XX XX"
+                                    required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactCompany">Şirket / Kurum</label><br><br>
+                                <input type="text" id="contactCompany" name="contactCompany"
+                                    placeholder="Şirket Adı (Opsiyonel)">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-secondary" id="cancelBtn">İptal</button>
+                        <button type="submit" class="btn btn-primary">
+                            <span>Teklif İste</span>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M2.5 17.5L17.5 2.5M17.5 2.5H7.5M17.5 2.5V12.5" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Service Detail Modal -->
+    <div class="service-modal-overlay" id="serviceModal">
+        <div class="service-modal-container">
+            <button class="service-modal-close" id="serviceModalClose">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <div class="service-modal-content" id="serviceModalContent">
+                <!-- Content will be dynamically loaded -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal-overlay" id="successModal" style="display: none; align-items: center; justify-content: center;">
+        <div class="modal-container" style="max-width: 500px; text-align: center;">
+            <button class="modal-close" id="successModalClose">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <div class="modal-content">
+                <div style="margin-bottom: 2rem;">
+                    <svg width="80" height="80" viewBox="0 0 24 24" fill="none" style="color: #10b981; margin: 0 auto;">
+                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none" opacity="0.2"/>
+                        <path d="M8 12l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <h2 style="margin-bottom: 1rem; color: var(--text-primary);">Başarılı!</h2>
+                <p id="successModalMessage" style="color: var(--text-secondary); margin-bottom: 2rem; line-height: 1.6;">
+                    Mesajınız başarıyla alındı! En kısa sürede size dönüş yapacağız.
+                </p>
+                <button class="btn btn-primary" id="successModalOkBtn" style="width: 100%;">
+                    <span>Tamam</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main JS loaded with defer to avoid blocking initial parse/paint -->
+    <!-- Main JS loaded with defer to avoid blocking initial parse/paint -->
+    <script src="script.js" defer></script>
+</body>
+
+</html>

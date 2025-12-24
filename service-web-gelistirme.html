@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="YAYTECH - Profesyonel Web Geliştirme Hizmetleri">
+    <title>Web Geliştirme - YAYTECH</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <style>
+        .service-page {
+            padding-top: 100px;
+            min-height: 100vh;
+        }
+
+        .service-page-hero {
+            background: var(--gradient-1);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .service-page-hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+        }
+
+        .service-page-hero p {
+            font-size: 1.3rem;
+            opacity: 0.9;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .service-page-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .service-page-section {
+            margin-bottom: 4rem;
+        }
+
+        .service-page-section h2 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            margin-bottom: 2rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .service-page-section h2::before {
+            content: '';
+            width: 5px;
+            height: 40px;
+            background: var(--gradient-1);
+            border-radius: 3px;
+        }
+
+        .service-page-image {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 20px;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow-xl);
+        }
+
+        .service-page-text {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+        }
+
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 1rem 2rem;
+            background: var(--bg-secondary);
+            color: var(--text-primary);
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 600;
+            margin-bottom: 3rem;
+            transition: all 0.3s ease;
+        }
+
+        .back-button:hover {
+            background: var(--primary-color);
+            color: white;
+            transform: translateX(-5px);
+        }
+
+        @media (max-width: 768px) {
+            .service-page-hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .service-page-hero p {
+                font-size: 1.1rem;
+            }
+
+            .service-page-image {
+                height: 300px;
+            }
+
+            .service-page-section h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="index.html" class="logo">
+                    <img src="YAYTECH.webp" alt="YAYTECH Logo" class="logo-img" width="50" height="50">
+                    <span class="logo-text">YAYTECH</span>
+                </a>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html#home" class="nav-link">Ana Sayfa</a></li>
+                    <li><a href="index.html#services" class="nav-link">Hizmetlerimiz</a></li>
+                    <li><a href="index.html#about" class="nav-link">Hakkımızda</a></li>
+                    <li><a href="index.html#contact" class="nav-link">İletişim</a></li>
+                </ul>
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="service-page">
+        <div class="service-page-hero">
+            <div class="container">
+                <h1>Web Geliştirme</h1>
+                <p>En son teknolojilerle ölçeklenebilir ve performanslı web uygulamaları geliştiriyoruz. Hızlı, güvenli
+                    ve modern çözümler.</p>
+            </div>
+        </div>
+
+        <div class="service-page-content">
+            <a href="index.html#services" class="back-button">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M12.5 15L7.5 10L12.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+                Geri Dön
+            </a>
+
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200&h=600&fit=crop"
+                alt="Web Geliştirme" class="service-page-image" loading="lazy" width="1200" height="600"
+                onerror="this.src='https://via.placeholder.com/1200x600/667eea/ffffff?text=Web+Geliştirme'">
+
+            <div class="service-page-section">
+                <h2>Hizmet Hakkında</h2>
+                <p class="service-page-text">
+                    Modern web teknolojileri kullanarak ölçeklenebilir, güvenli ve yüksek performanslı web uygulamaları
+                    geliştiriyoruz. Frontend ve backend geliştirme konusunda uzman ekibimizle projelerinizi hayata
+                    geçiriyoruz.
+                </p>
+                <p class="service-page-text">
+                    React, Vue, Node.js, Python gibi modern teknolojilerle kurumsal düzeyde web uygulamaları
+                    geliştiriyoruz. Her projede kod kalitesi, güvenlik ve performansı ön planda tutuyoruz.
+                </p>
+            </div>
+
+            <div class="service-page-section">
+                <h2>Özellikler</h2>
+                <div class="service-features">
+                    <div class="service-feature-item">
+                        <h4>Modern Teknolojiler</h4>
+                        <p>React, Vue, Node.js, Python ve daha fazlası ile güncel teknolojiler kullanıyoruz.</p>
+                    </div>
+                    <div class="service-feature-item">
+                        <h4>Ölçeklenebilir Mimari</h4>
+                        <p>Büyüyen ihtiyaçlarınıza uyum sağlayan, esnek ve ölçeklenebilir yapılar kuruyoruz.</p>
+                    </div>
+                    <div class="service-feature-item">
+                        <h4>Güvenlik</h4>
+                        <p>En yüksek güvenlik standartları, SSL sertifikaları ve güvenlik protokolleri.</p>
+                    </div>
+                    <div class="service-feature-item">
+                        <h4>API Entegrasyonu</h4>
+                        <p>Üçüncü parti servislerle sorunsuz entegrasyon ve RESTful API geliştirme.</p>
+                    </div>
+                    <div class="service-feature-item">
+                        <h4>Veritabanı Yönetimi</h4>
+                        <p>Optimize edilmiş veritabanı yapıları, MySQL, PostgreSQL, MongoDB desteği.</p>
+                    </div>
+                    <div class="service-feature-item">
+                        <h4>Performans Optimizasyonu</h4>
+                        <p>Hızlı yükleme süreleri, optimize edilmiş kod ve performans testleri.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-page-section">
+                <h2>Çalışma Süreci</h2>
+                <ol
+                    style="color: var(--text-secondary); line-height: 2.5; font-size: 1.2rem; padding-left: 2rem; max-width: 800px;">
+                    <li><strong>Teknik Gereksinim Analizi:</strong> Projenizin teknik ihtiyaçlarını detaylı analiz
+                        ediyoruz.</li>
+                    <li><strong>Mimari Tasarım:</strong> Ölçeklenebilir ve güvenli mimari tasarım oluşturuyoruz.</li>
+                    <li><strong>Geliştirme Ortamı:</strong> Geliştirme ve test ortamlarını kuruyoruz.</li>
+                    <li><strong>Kodlama:</strong> Modern standartlara uygun kodlama yapıyoruz.</li>
+                    <li><strong>Test:</strong> Güvenlik ve performans testleri gerçekleştiriyoruz.</li>
+                    <li><strong>Deployment:</strong> Yayınlama ve sürekli destek hizmeti sunuyoruz.</li>
+                </ol>
+            </div>
+
+            <div class="service-detail-cta">
+                <h3>Bu Hizmeti İster misiniz?</h3>
+                <p>Projeniz için detaylı bilgi almak ve teklif istemek için bizimle iletişime geçin.</p>
+                <a href="index.html#contact" class="btn btn-primary">
+                    <span>İletişime Geç</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </a>
+                <button class="btn btn-secondary"
+                    onclick="document.getElementById('startProjectBtn')?.click() || window.location.href=='index.html#home'">
+                    <span>Projeye Başla</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <img src="YAYTECH.webp" alt="YAYTECH Logo" class="logo-img" width="60" height="60">
+                        <span class="logo-text">YAYTECH</span>
+                    </div>
+                    <p>İnovatif teknoloji çözümleri ile geleceği şekillendiriyoruz.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Hızlı Linkler</h4>
+                        <ul>
+                            <li><a href="index.html#home">Ana Sayfa</a></li>
+                            <li><a href="index.html#services">Hizmetlerimiz</a></li>
+                            <li><a href="index.html#about">Hakkımızda</a></li>
+                            <li><a href="index.html#contact">İletişim</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Hizmetler</h4>
+                        <ul>
+                            <li><a href="service-web-tasarim.html">Web Tasarım</a></li>
+                            <li><a href="service-web-gelistirme.html">Web Geliştirme</a></li>
+                            <li><a href="service-seo.html">SEO</a></li>
+                            <li><a href="service-site-yenileme.html">Site Yenileme</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>İletişim</h4>
+                        <ul>
+                            <li>info@yaytech.com</li>
+                            <li>+90 (XXX) XXX XX XX</li>
+                            <li>İstanbul, Türkiye</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 YAYTECH. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
